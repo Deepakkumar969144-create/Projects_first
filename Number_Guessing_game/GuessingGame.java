@@ -13,8 +13,8 @@ public class GuessingGame {
                 // Ye 0 se 99 tak koi bhi random number dega.
             int guess;
             int count = 0 ;
-            System.out.println("Number Guessing Game");
-            System.out.println("Guess a number between 1 and 100");
+            System.out.println("    ---Number Guessing Game---   ");
+            System.out.println(" Guess a number between 1 and 100");
     
             while(true){ // condition true hai to loop infinite chalega 
                 System.out.print("Enter your guess: ");
